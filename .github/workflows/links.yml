@@ -1,0 +1,38 @@
+name: Weekly link check
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - id: links
+        run: npm run links
+        continue-on-error: true
+      - name: Open or update the issue
+        if: steps.links.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # No report means the script itself crashed, so fail the job.
+          test -f link-report.md
+          gh label create dead-links --color B60205 --force
+          number=$(gh issue list --label dead-links --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file link-report.md
+          else
+            gh issue create --title "Dead links" --label dead-links --body-file link-report.md
+          fi

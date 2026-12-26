@@ -1,0 +1,1056 @@
+# Every link in the README comes from this file.
+# After a change run: npm run build
+# Field rules are in CONTRIBUTING.md.
+
+- id: role
+  name: "The CTO role"
+  intro: "What the job is, and how it changes as the company grows."
+  links:
+    - title: "The Different CTO Roles"
+      url: https://www.allthingsdistributed.com/2007/07/the_different_cto_roles.html
+      author: "Werner Vogels"
+      year: 2007
+      time: 4
+      cost: Free
+      size: Any
+      start: true
+      why: "\"CTO\" is several different jobs. Find out which one your company needs before you accept it."
+    - title: "#define CTO"
+      url: https://blog.gregbrockman.com/figuring-out-the-cto-role-at-stripe
+      author: "Greg Brockman"
+      year: 2014
+      time: 12
+      cost: Free
+      size: Growing
+      why: "Stripe's first CTO asks other CTOs what they do, then works out his own version of the role."
+    - title: "VP Engineering vs CTO"
+      url: https://avc.com/2011/10/vp-engineering-vs-cto/
+      author: "Fred Wilson"
+      year: 2011
+      time: short
+      cost: Free
+      size: Small
+      why: "An investor's short explanation of why these are two jobs that need two kinds of people."
+    - title: "Evolution of my role as a founder CTO"
+      url: https://miguelcarranza.es/cto
+      author: "Miguel Carranza"
+      year: 2021
+      time: 11
+      cost: Free
+      size: Small
+      why: "How the work of RevenueCat's founding CTO changed over the first three years."
+    - title: "Give Away Your Legos"
+      url: https://review.firstround.com/give-away-your-legos-and-other-commandments-for-scaling-startups/
+      author: "Molly Graham, First Round Review"
+      year: 2015
+      time: 18
+      cost: Free
+      size: Growing
+      why: "In a growing company you must keep handing over work you love. Expect it to feel bad."
+    - title: "The reality of being a CTO"
+      url: https://leaddev.com/leadership/the-reality-of-being-a-cto
+      author: "James Stanier, LeadDev"
+      year: 2026
+      time: 10
+      cost: Free, limited views
+      size: Any
+      why: "Your team is now the CEO, finance and sales. The technology is the part you answer for."
+
+- id: first-90-days
+  name: "First 90 days"
+  intro: "Learn how things work before you change them."
+  links:
+    - title: "Your first 90 days as CTO or VP Engineering"
+      url: https://lethain.com/first-ninety-days-cto-vpe/
+      author: "Will Larson"
+      year: 2020
+      time: 19
+      cost: Free
+      size: Any
+      start: true
+      why: "The most complete checklist on this subject. Pick from it, because nobody can do all of it."
+    - title: "How to spend your first 30 days in a new senior-level role"
+      url: https://larahogan.me/blog/first-30-days-new-role/
+      author: "Lara Hogan"
+      year: 2023
+      time: 8
+      cost: Free
+      size: Any
+      why: "Use the first month to learn and to build relationships."
+    - title: "A Career Cold Start Algorithm"
+      url: https://boz.com/articles/career-cold-start
+      author: "Andrew Bosworth"
+      year: 2018
+      time: 3
+      cost: Free
+      size: Any
+      why: "A 30-minute meeting script: what should I know, what is hard now, who else should I meet?"
+    - title: "Surviving the Organisational Side Quest"
+      url: https://www.noidea.dog/blog/surviving-the-organisational-side-quest
+      author: "Tanya Reilly"
+      year: 2020
+      time: 4
+      cost: Free
+      size: Growing
+      why: "Why projects get stuck for reasons nobody tells you, and how to go and find out."
+    - title: "Questions for our first 1:1"
+      url: https://larahogan.me/blog/first-one-on-one-questions/
+      author: "Lara Hogan"
+      year: 2016
+      time: 3
+      cost: Free
+      size: Any
+      why: "A ready list of questions for your first meeting with each person who reports to you."
+    - title: "Chesterton's Fence"
+      url: https://fs.blog/chestertons-fence/
+      author: "Farnam Street"
+      year: 2022
+      time: 6
+      cost: Free
+      size: Any
+      why: "Before you remove something, find out why somebody put it there."
+    - title: "Things You Should Never Do, Part I"
+      url: https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
+      author: "Joel Spolsky"
+      year: 2000
+      time: 6
+      cost: Free
+      size: Any
+      why: "The classic case against rewriting from scratch: old code holds years of bug fixes."
+
+- id: strategy
+  name: "Strategy and roadmap"
+  intro: "Decide what the tech team will do, and write it down so people can use it."
+  links:
+    - title: "Good engineering strategy is boring"
+      url: https://lethain.com/good-engineering-strategy-is-boring/
+      author: "Will Larson"
+      year: 2020
+      time: 10
+      cost: Free
+      size: Any
+      start: true
+      why: "Write five design documents, then pull the strategy out of what they have in common."
+    - title: "Run less software"
+      url: https://www.intercom.com/blog/run-less-software
+      author: "Rich Archbold, Intercom"
+      year: 2018
+      time: 15
+      cost: Free
+      size: Growing
+      why: "One company's strategy in three rules: standard technology, outsource the ordinary, build only what gives an edge."
+    - title: "Crafting Engineering Strategy"
+      url: https://craftingengstrategy.com/
+      author: "Will Larson"
+      year: 2025
+      time: reference
+      cost: See site
+      size: Growing
+      why: "A full book on the subject, for when one article is not enough."
+    - title: "Choose Boring Technology"
+      url: https://mcfunley.com/choose-boring-technology
+      author: "Dan McKinley"
+      year: 2015
+      time: 8
+      cost: Free
+      size: Any
+      why: "You can afford only a few new technologies at a time. Spend them where they matter."
+    - title: "The Alternative to Roadmaps"
+      url: https://www.svpg.com/the-alternative-to-roadmaps/
+      author: "Marty Cagan"
+      year: 2015
+      time: 6
+      cost: Free
+      size: Growing
+      why: "Give teams problems to solve and results to reach, instead of a list of features."
+    - title: "Products Over Projects"
+      url: https://martinfowler.com/articles/products-over-projects.html
+      author: "Sriram Narayan"
+      year: 2018
+      time: 30
+      cost: Free
+      size: Large
+      why: "Fund stable teams that stay with a product, instead of temporary project teams."
+    - title: "Technology Radar"
+      url: https://www.thoughtworks.com/radar
+      author: "Thoughtworks"
+      year: 2026
+      time: reference
+      cost: Free
+      size: Any
+      why: "One consultancy's view on what to adopt, try or avoid. Read it as an opinion."
+
+- id: ai
+  name: "Leading a team that uses AI"
+  intro: "Rules, cost, risk and honest measurement for AI tools and agents."
+  links:
+    - title: "Clear and communicated AI stance"
+      url: https://dora.dev/capabilities/clear-and-communicated-ai-stance/
+      author: "DORA"
+      year: 2026
+      time: 4
+      cost: Free
+      size: Any
+      start: true
+      why: "Unclear rules make some developers too careful and others careless. Start by writing yours down."
+    - title: "State of AI-assisted Software Development"
+      url: https://dora.dev/research/2025/dora-report/
+      author: "DORA"
+      year: 2025
+      time: reference
+      cost: Free
+      size: Any
+      why: "AI amplifies what is already there. Strong teams gain, and weak processes get weaker."
+    - title: "Changing our developer productivity experiment"
+      url: https://metr.org/blog/2026-02-24-uplift-update/
+      author: "METR"
+      year: 2026
+      time: 8
+      cost: Free
+      size: Any
+      why: "Its 2025 trial found developers 19% slower with AI. This update explains why newer results are hard to trust."
+    - title: "How tech companies measure the impact of AI"
+      url: https://newsletter.pragmaticengineer.com/p/how-tech-companies-measure-the-impact-of-ai
+      author: "Gergely Orosz and Laura Tacho"
+      year: 2025
+      time: 30
+      cost: Free
+      size: Growing
+      why: "Real metrics that companies use to decide if AI tools are worth the money."
+    - title: "The lethal trifecta for AI agents"
+      url: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
+      author: "Simon Willison"
+      year: 2025
+      time: 7
+      cost: Free
+      size: Any
+      why: "Private data, untrusted content and a way to send data out: an agent with all three can leak your data."
+    - title: "Top 10 for Agentic Applications"
+      url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+      author: "OWASP"
+      year: 2025
+      time: reference
+      cost: Free
+      size: Any
+      why: "The main security risks of agents that plan and act on their own."
+    - title: "AI Act"
+      url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+      author: "European Commission"
+      time: 11
+      cost: Free
+      size: Any
+      why: "The official overview of the EU rules, by risk level. Check it if you have users in the EU."
+
+- id: hiring
+  name: "Hiring"
+  intro: "Find people, test what matters, and stop losing good candidates."
+  links:
+    - title: "The Hiring Post"
+      url: https://sockpuppet.org/blog/2015/03/06/the-hiring-post/
+      author: "Thomas Ptacek"
+      year: 2015
+      time: 15
+      cost: Free
+      size: Any
+      start: true
+      why: "Interviews predict little. Work samples, given the same way to everyone, tell you more."
+    - title: "The Guerrilla Guide to Interviewing"
+      url: https://www.joelonsoftware.com/2006/10/25/the-guerrilla-guide-to-interviewing-version-30/
+      author: "Joel Spolsky"
+      year: 2006
+      time: 24
+      cost: Free
+      size: Small
+      why: "Look for people who are smart and get things done. If you are unsure, do not hire."
+    - title: "The Real 11 Reasons I Don't Hire You"
+      url: https://charity.wtf/p/the-real-11-reasons-i-dont-hire-you
+      author: "Charity Majors"
+      year: 2019
+      time: 8
+      cost: Free
+      size: Small
+      why: "A \"no\" is often about what the team needs now, and says little about the candidate."
+    - title: "Hiring and the market for lemons"
+      url: https://danluu.com/hiring-lemons/
+      author: "Dan Luu"
+      year: 2016
+      time: 19
+      cost: Free
+      size: Any
+      why: "Argues against the idea that good developers are never on the job market."
+    - title: "In Praise of \"Normal\" Engineers"
+      url: https://charity.wtf/p/in-praise-of-normal-engineers
+      author: "Charity Majors"
+      year: 2025
+      time: 13
+      cost: Free
+      size: Any
+      why: "Teams own software, not individuals. Build a place where ordinary good engineers do great work."
+    - title: "Yes, You Can Use AI in Our Interviews"
+      url: https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/
+      author: "Simon Newton, Canva"
+      year: 2025
+      time: 6
+      cost: Free
+      size: Any
+      why: "Canva expects candidates to use AI tools, and explains how the interviews had to change."
+    - title: "Guide to Technical Recruiting and Hiring"
+      url: https://www.holloway.com/g/technical-recruiting-hiring/preview
+      author: "Holloway"
+      year: 2019
+      time: reference
+      cost: Free preview, paid
+      size: Growing
+      why: "A book-length reference for building a hiring process from nothing."
+
+- id: people
+  name: "People and teams"
+  intro: "One-to-ones, feedback, team size and meetings."
+  links:
+    - title: "Staying on the path to high performing teams"
+      url: https://lethain.com/durably-excellent-teams/
+      author: "Will Larson"
+      year: 2018
+      time: 6
+      cost: Free
+      size: Growing
+      start: true
+      why: "Teams are in one of four states, from falling behind to innovating. Each needs different help."
+    - title: "Sizing engineering teams"
+      url: https://lethain.com/sizing-engineering-teams/
+      author: "Will Larson"
+      year: 2018
+      time: 4
+      cost: Free
+      size: Growing
+      why: "Clear starting numbers, such as 6 to 8 engineers for each manager."
+    - title: "1-1 meetings"
+      url: https://handbook.gitlab.com/handbook/leadership/1-1/
+      author: "GitLab Handbook"
+      time: 21
+      cost: Free
+      size: Any
+      why: "How a company that writes everything down runs its one-to-ones."
+    - title: "Feedback Equation"
+      url: https://larahogan.me/blog/feedback-equation/
+      author: "Lara Hogan"
+      year: 2018
+      time: 3
+      cost: Free
+      size: Any
+      why: "Observation, impact, then a question or request. Use it when you must say a hard thing."
+    - title: "Long live the engineering manager"
+      url: https://leaddev.com/management/long-live-the-engineering-manager
+      author: "Liz de Moll, LeadDev"
+      year: 2026
+      time: 6
+      cost: Free, limited views
+      size: Any
+      why: "AI removes status updates. Remove the manager too, and coordination lands on your engineers."
+    - title: "A Manager's Bill of Responsibilities (and Rights)"
+      url: https://charity.wtf/p/a-managers-bill-of-responsibilities-and-rights
+      author: "Charity Majors"
+      year: 2019
+      time: 3
+      cost: Free
+      size: Any
+      why: "A one-page answer to \"what does a manager owe the team?\""
+    - title: "Maker's Schedule, Manager's Schedule"
+      url: https://www.paulgraham.com/makersschedule.html
+      author: "Paul Graham"
+      year: 2009
+      time: 5
+      cost: Free
+      size: Any
+      why: "One meeting can cost a developer half a day. Plan your team's calendar with that in mind."
+
+- id: layoffs
+  name: "Layoffs and hard news"
+  intro: "How to do the worst part of the job with care. Get local legal advice first."
+  links:
+    - title: "The Right Way to Lay People Off"
+      url: https://a16z.com/the-right-way-to-lay-people-off/
+      author: "Ben Horowitz"
+      year: 2010
+      time: 10
+      cost: Free
+      size: Any
+      start: true
+      why: "Advice from a CEO who went through three layoffs and kept the company alive."
+    - title: "A Message from Co-Founder and CEO Brian Chesky"
+      url: https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky
+      author: "Airbnb"
+      year: 2020
+      time: 8
+      cost: Free
+      size: Any
+      why: "The full layoff message: why, how people were chosen, and what those leaving receive."
+    - title: "CEO Patrick Collison's email to Stripe employees"
+      url: https://stripe.com/gb/newsroom/news/ceo-patrick-collisons-email-to-stripe-employees
+      author: "Stripe"
+      year: 2022
+      time: 6
+      cost: Free
+      size: Any
+      why: "An example of leaders taking responsibility for over-hiring in plain words."
+    - title: "Making staff redundant"
+      url: https://www.gov.uk/staff-redundant
+      author: "GOV.UK"
+      time: reference
+      cost: Free
+      size: Any
+      why: "The official UK rules. Other countries differ, so use it to see what kind of rules to look for."
+
+- id: career
+  name: "Career growth, developer to CTO"
+  intro: "The steps on the way up, and the good reasons to stop or step back."
+  links:
+    - title: "The Engineer/Manager Pendulum"
+      url: https://charity.wtf/p/the-engineer-manager-pendulum
+      author: "Charity Majors"
+      year: 2017
+      time: 6
+      cost: Free
+      size: Any
+      start: true
+      why: "Management is a change of job. You can go back to engineering, and it can make you better at both."
+    - title: "The Definition of a Tech Lead"
+      url: https://www.patkua.com/blog/the-definition-of-a-tech-lead/
+      author: "Pat Kua"
+      year: 2020
+      time: 10
+      cost: Free
+      size: Any
+      why: "Helps you and your boss agree on what the first leadership step includes."
+    - title: "On Being a Senior Engineer"
+      url: https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/
+      author: "John Allspaw"
+      year: 2012
+      time: 23
+      cost: Free
+      size: Any
+      why: "Describes seniority as maturity: how you take criticism, estimate and work with others."
+    - title: "Staff archetypes"
+      url: https://staffeng.com/guides/staff-archetypes/
+      author: "Will Larson"
+      year: 2020
+      time: 8
+      cost: Free
+      size: Growing
+      why: "Four ways to be very senior without managing people."
+    - title: "Being Glue"
+      url: https://www.noidea.dog/glue
+      author: "Tanya Reilly"
+      year: 2019
+      time: 22
+      cost: Free
+      size: Any
+      why: "The work that holds a team together is often not rewarded. Know this before you take it all on."
+    - title: "Engineering Ladders"
+      url: https://www.engineeringladders.com/
+      author: "Jorge Fusaro"
+      time: 5
+      cost: Free
+      size: Growing
+      why: "A framework for levels and expectations that you can adapt to your company."
+    - title: "The Trident Model of Career Development"
+      url: https://www.patkua.com/blog/the-trident-model-of-career-development/
+      author: "Pat Kua"
+      year: 2024
+      time: 5
+      cost: Free
+      size: Growing
+      why: "Three career tracks instead of two, so leading through technology is not confused with managing people."
+
+- id: delivery
+  name: "Delivery and metrics"
+  intro: "Ship more often, and measure without fooling yourself."
+  links:
+    - title: "DORA's software delivery performance metrics"
+      url: https://dora.dev/guides/dora-metrics/
+      author: "DORA"
+      year: 2026
+      time: 6
+      cost: Free
+      size: Any
+      start: true
+      why: "What to measure about delivery, and the common ways these numbers get misused."
+    - title: "Agentic Code Review"
+      url: https://www.oreilly.com/radar/agentic-code-review/
+      author: "Addy Osmani"
+      year: 2026
+      time: 25
+      cost: Free
+      size: Any
+      why: "Agents write code faster than people can read it, so review is the new slow step. How to adapt it."
+    - title: "Measuring developer productivity? A response to McKinsey"
+      url: https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity
+      author: "Gergely Orosz and Kent Beck"
+      year: 2023
+      time: 17
+      cost: Free
+      size: Any
+      why: "Read this before anyone asks you to score individual developers."
+    - title: "How Big Tech Runs Tech Projects"
+      url: https://newsletter.pragmaticengineer.com/p/project-management-in-tech
+      author: "Gergely Orosz"
+      year: 2021
+      time: 23
+      cost: Free
+      size: Growing
+      why: "Many large tech companies let each team choose how it works, and few of them insist on Scrum."
+    - title: "Shape Up"
+      url: https://basecamp.com/shapeup
+      author: "Ryan Singer, Basecamp"
+      year: 2019
+      time: book
+      cost: Free
+      size: Small
+      why: "Fix the time and let the scope change. A whole planning method in one free book."
+    - title: "Google's code review guide"
+      url: https://google.github.io/eng-practices/review/
+      author: "Google"
+      time: reference
+      cost: Free
+      size: Any
+      why: "Short rules for reviewers and authors that are easy to copy."
+    - title: "Continuous Integration"
+      url: https://martinfowler.com/articles/continuousIntegration.html
+      author: "Martin Fowler"
+      year: 2024
+      time: 62
+      cost: Free
+      size: Any
+      why: "Everyone merges at least daily. The long, updated explanation of what that requires."
+
+- id: architecture
+  name: "Architecture and decisions"
+  intro: "Choose a structure your team can carry, and record why you chose it."
+  links:
+    - title: "Monolith First"
+      url: https://martinfowler.com/bliki/MonolithFirst.html
+      author: "Martin Fowler"
+      year: 2015
+      time: 5
+      cost: Free
+      size: Small
+      start: true
+      why: "Most successful microservice systems he has seen began as a monolith."
+    - title: "Deconstructing the Monolith"
+      url: https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity
+      author: "Shopify"
+      year: 2019
+      time: 11
+      cost: Free
+      size: Large
+      why: "Shopify kept one codebase and drew strict lines inside it."
+    - title: "Goodbye Microservices"
+      url: https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices
+      author: "Twilio Segment"
+      year: 2018
+      time: 14
+      cost: Free
+      size: Growing
+      why: "A small team could not keep up with more than 140 services, so it went back to one."
+    - title: "Documenting Architecture Decisions"
+      url: https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+      author: "Michael Nygard"
+      year: 2011
+      time: 6
+      cost: Free
+      size: Any
+      why: "The article that made decision records popular. One short file for each decision."
+    - title: "Design Docs at Google"
+      url: https://www.industrialempathy.com/posts/design-docs-at-google/
+      author: "Malte Ubl"
+      year: 2020
+      time: 21
+      cost: Free
+      size: Growing
+      why: "When a design document is worth writing, what goes in it, and when to skip it."
+    - title: "Questions for a new technology"
+      url: https://kellanem.com/notes/new-tech
+      author: "Kellan Elliott-McCrea"
+      year: 2019
+      time: 2
+      cost: Free
+      size: Any
+      why: "What to ask when someone says \"we should use this new technology\"."
+    - title: "The C4 model"
+      url: https://c4model.com/
+      author: "Simon Brown"
+      time: reference
+      cost: Free
+      size: Any
+      why: "Four zoom levels for drawing a system, so that different readers get the right drawing."
+
+- id: tech-debt
+  name: "Tech debt and build vs buy"
+  intro: "What to fix, what to replace, what to buy."
+  links:
+    - title: "Is High Quality Software Worth the Cost?"
+      url: https://martinfowler.com/articles/is-quality-worth-cost.html
+      author: "Martin Fowler"
+      year: 2019
+      time: 13
+      cost: Free
+      size: Any
+      start: true
+      why: "Good internal quality makes new features cheaper, and sooner than people expect. Use it with your CEO."
+    - title: "Migrations: the sole scalable fix to tech debt"
+      url: https://lethain.com/migrations/
+      author: "Will Larson"
+      year: 2018
+      time: 6
+      cost: Free
+      size: Growing
+      why: "How to run a migration to the end. A half-finished one costs you twice."
+    - title: "Patterns of Legacy Displacement"
+      url: https://martinfowler.com/articles/patterns-legacy-displacement/
+      author: "Ian Cartwright, Rob Horn and James Lewis"
+      year: 2024
+      time: 28
+      cost: Free
+      size: Large
+      why: "Replace an old system in parts, and change the habits that made it old."
+    - title: "Exit the haunted forest"
+      url: https://increment.com/software-architecture/exit-the-haunted-forest/
+      author: "Increment"
+      year: 2020
+      time: 11
+      cost: Free
+      size: Any
+      why: "Signs that code is beyond repair, and how to replace it without a disaster."
+    - title: "Online migrations at scale"
+      url: https://stripe.com/blog/online-migrations
+      author: "Stripe"
+      year: 2017
+      time: 8
+      cost: Free
+      size: Growing
+      why: "Moving live data in four steps, starting with writing to both places."
+    - title: "AI is changing the build-versus-buy equation"
+      url: https://www.cio.com/article/4250943/ai-is-changing-the-build-versus-buy-equation-are-cios-ready.html
+      author: "Nick Colisto, CIO"
+      year: 2026
+      time: 7
+      cost: Free
+      size: Any
+      why: "AI makes software cheaper to create, and it still costs money to own. Five questions to ask first."
+    - title: "Utility vs Strategic Dichotomy"
+      url: https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html
+      author: "Martin Fowler"
+      year: 2010
+      time: 6
+      cost: Free
+      size: Any
+      why: "Build what makes you different from competitors. Buy the rest, such as payroll."
+
+- id: incidents
+  name: "Incidents and reliability"
+  intro: "What to do during an outage, and how to learn from it."
+  links:
+    - title: "Incident Response Guide"
+      url: https://docs.pagerduty.com/ops-guides/incident-response-guide
+      author: "PagerDuty"
+      time: reference
+      cost: Free
+      size: Any
+      start: true
+      why: "Who does what while it is still burning. Read it before you need it."
+    - title: "Cloudflare outage on November 18, 2025"
+      url: https://blog.cloudflare.com/18-november-2025-outage/
+      author: "Cloudflare"
+      year: 2025
+      time: 13
+      cost: Free
+      size: Any
+      why: "A public review of a very large outage: a permission change doubled a file, and the software could not load it."
+    - title: "Postmortem culture"
+      url: https://sre.google/sre-book/postmortem-culture/
+      author: "Google SRE Book"
+      year: 2017
+      time: 10
+      cost: Free
+      size: Any
+      why: "Why blame hides the facts you need, and how to run reviews without it."
+    - title: "Postmortem of database outage of January 31"
+      url: https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/
+      author: "GitLab"
+      year: 2017
+      time: 19
+      cost: Free
+      size: Any
+      why: "A wrong delete, then backups that did not work. Test your own restore this week."
+    - title: "Being on-call"
+      url: https://sre.google/sre-book/being-on-call/
+      author: "Google SRE Book"
+      year: 2017
+      time: 14
+      cost: Free
+      size: Growing
+      why: "How to share the nights so that nobody burns out."
+    - title: "Implementing SLOs"
+      url: https://sre.google/workbook/implementing-slos/
+      author: "Google SRE Workbook"
+      year: 2018
+      time: 38
+      cost: Free
+      size: Growing
+      why: "Agree how reliable is reliable enough, then use that to choose between features and repairs."
+    - title: "How Complex Systems Fail"
+      url: https://how.complexsystems.fail/
+      author: "Richard Cook"
+      year: 1998
+      time: 9
+      cost: Free
+      size: Any
+      why: "Eighteen short points. Big failures need several small ones at the same time."
+
+- id: security
+  name: "Security and compliance"
+  intro: "The basics, SOC 2, privacy, and what your board should ask."
+  links:
+    - title: "The SOC2 starting seven"
+      url: https://www.latacora.com/blog/2020/03/12/soc2-starting-seven/
+      author: "Latacora"
+      year: 2020
+      time: 16
+      cost: Free
+      size: Small
+      start: true
+      why: "Seven things to do before SOC 2 that also improve your security."
+    - title: "Security 101 for SaaS startups"
+      url: https://github.com/forter/security-101-for-saas-startups
+      author: "Forter"
+      time: reference
+      cost: Free
+      size: Small
+      why: "What to do now and what can wait until you are bigger."
+    - title: "Prompt injection is not SQL injection"
+      url: https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection
+      author: "UK NCSC"
+      year: 2025
+      time: 8
+      cost: Free
+      size: Any
+      why: "Models do not separate instructions from data, so the usual fix does not exist. Limit what the AI can do."
+    - title: "The 18 CIS Critical Security Controls"
+      url: https://www.cisecurity.org/controls/cis-controls-list
+      author: "CIS"
+      time: reference
+      cost: Free
+      size: Any
+      why: "A list of security basics to compare with your own company."
+    - title: "OWASP Top 10"
+      url: https://top10.owasp.org/2025/
+      author: "OWASP"
+      year: 2025
+      time: reference
+      cost: Free
+      size: Any
+      why: "The most serious web application risks. The 2025 list includes software supply chain failures."
+    - title: "Cyber Security Toolkit for Boards"
+      url: https://www.ncsc.gov.uk/collection/board-toolkit
+      author: "UK NCSC"
+      year: 2023
+      time: reference
+      cost: Free
+      size: Any
+      why: "Helps you talk about security with people who are not technical."
+    - title: "GDPR compliance checklist"
+      url: https://gdpr.eu/checklist/
+      author: "GDPR.eu"
+      time: 10
+      cost: Free
+      size: Any
+      why: "A plain checklist for companies with users in the EU. It does not replace a lawyer."
+
+- id: cloud-cost
+  name: "Cloud cost and vendors"
+  intro: "Understand the bill, then negotiate it."
+  links:
+    - title: "What is FinOps?"
+      url: https://www.finops.org/introduction/what-is-finops/
+      author: "FinOps Foundation"
+      year: 2026
+      time: 5
+      cost: Free
+      size: Growing
+      start: true
+      why: "Engineers, finance and product own the cloud bill together."
+    - title: "AI FinOps Overview"
+      url: https://www.finops.org/wg/finops-for-ai-overview/
+      author: "FinOps Foundation"
+      year: 2025
+      time: 17
+      cost: Free
+      size: Growing
+      why: "How to track AI spending. Measure the cost of a successful result, not the cost of a token."
+    - title: "The Cost of Cloud, a Trillion Dollar Paradox"
+      url: https://a16z.com/the-cost-of-cloud-a-trillion-dollar-paradox/
+      author: "Sarah Wang and Martin Casado, a16z"
+      year: 2021
+      time: 19
+      cost: Free
+      size: Large
+      why: "At scale, cloud spending can weigh on the value of the whole company."
+    - title: "Our cloud-exit savings will now top ten million over five years"
+      url: https://world.hey.com/dhh/our-cloud-exit-savings-will-now-top-ten-million-over-five-years-c7d9b5bd
+      author: "David Heinemeier Hansson, 37signals"
+      year: 2024
+      time: 4
+      cost: Free
+      size: Growing
+      why: "The cloud bill fell from $3.2 million to $1.3 million a year. One company with steady growth, so do your own sums."
+    - title: "Manage costs effectively"
+      url: https://code.claude.com/docs/en/costs
+      author: "Claude Code docs"
+      year: 2026
+      time: 26
+      cost: Free
+      size: Any
+      why: "One vendor's published cost per developer for a coding agent, and ways to limit it. Useful for a first budget."
+    - title: "The SSO Wall of Shame"
+      url: https://sso.tax/
+      author: "sso.tax"
+      time: reference
+      cost: Free
+      size: Any
+      why: "Vendors that charge much more for single sign-on. Check it before you agree on a price."
+    - title: "Standard contracts"
+      url: https://commonpaper.com/standards/
+      author: "Common Paper"
+      time: reference
+      cost: Free
+      size: Small
+      why: "Free standard agreements written by lawyers, so you know what normal terms look like."
+
+- id: board-and-ceo
+  name: "Money, the board and the CEO"
+  intro: "Explain technology to people who think in money and risk."
+  links:
+    - title: "How to present to executives"
+      url: https://lethain.com/present-to-executives/
+      author: "Will Larson"
+      year: 2021
+      time: 8
+      cost: Free
+      size: Any
+      start: true
+      why: "Why these presentations go wrong, and a structure that works better."
+    - title: "Preparing a Board Deck"
+      url: https://articles.sequoiacap.com/preparing-a-board-deck
+      author: "Sequoia"
+      time: 4
+      cost: Free
+      size: Small
+      why: "What the first board meetings should cover. Prepare just enough, and a written memo is fine."
+    - title: "Answer the Question!"
+      url: https://www.kellblog.com/the-one-key-to-dealing-with-senior-executives-answer-the-question/
+      author: "Dave Kellogg"
+      year: 2012
+      time: 4
+      cost: Free
+      size: Any
+      why: "Give the answer first. Explain after that, if they ask."
+    - title: "Communication is The Job"
+      url: https://boz.com/articles/communication-is-the-job
+      author: "Andrew Bosworth"
+      year: 2016
+      time: 5
+      cost: Free
+      size: Any
+      why: "Leaders connect people with information. Say nothing, and others will guess."
+    - title: "SaaS business model"
+      url: https://stripe.com/guides/atlas/business-of-saas
+      author: "Stripe"
+      time: 19
+      cost: Free
+      size: Small
+      why: "Churn, margin and growth explained for people who build the product."
+    - title: "Default Alive or Default Dead?"
+      url: https://www.paulgraham.com/aord.html
+      author: "Paul Graham"
+      year: 2015
+      time: 7
+      cost: Free
+      size: Small
+      why: "Will you reach profit on the money you have left? A CTO should know the answer too."
+    - title: "The Secret to Making Board Meetings Suck Less"
+      url: https://review.firstround.com/the-secret-to-making-board-meetings-suck-less/
+      author: "First Round Review"
+      year: 2015
+      time: 14
+      cost: Free
+      size: Small
+      why: "Talk to each board member before the meeting, and send the material at least four days early."
+
+- id: due-diligence
+  name: "Due diligence and fundraising"
+  intro: "What investors and buyers check, so you can check it first."
+  links:
+    - title: "Technology Due Diligence Checklist"
+      url: https://akfpartners.com/growth-blog/technical-due-diligence-checklists
+      author: "AKF Partners"
+      year: 2025
+      time: 10
+      cost: Free
+      size: Any
+      start: true
+      why: "The questions a firm asks for investors and buyers, now with sections on AI."
+    - title: "Due diligence checklist"
+      url: https://www.raphaelbauer.com/posts/due-diligence/
+      author: "Raphael Bauer"
+      year: 2024
+      time: 3
+      cost: Free
+      size: Any
+      why: "Links to a spreadsheet of questions that you grade red, yellow or green. Useful in your first weeks too."
+    - title: "Series A diligence checklist"
+      url: https://www.ycombinator.com/library/3h-series-a-diligence-checklist
+      author: "Y Combinator"
+      time: reference
+      cost: Free
+      size: Small
+      why: "The documents investors ask for. Collect them before the round starts."
+    - title: "OpenSSF Scorecard"
+      url: https://github.com/ossf/scorecard
+      author: "OpenSSF"
+      time: reference
+      cost: Free
+      size: Any
+      why: "A tool that scores the security practices of open source projects, yours or your dependencies."
+    - title: "The Legal Side of Open Source"
+      url: https://opensource.guide/legal/
+      author: "Open Source Guides"
+      time: 14
+      cost: Free
+      size: Any
+      why: "License basics. Buyers will ask which licenses are in your product."
+    - title: "Bottlenecks of Scaleups"
+      url: https://martinfowler.com/articles/bottlenecks-of-scaleups/
+      author: "Thoughtworks"
+      year: 2024
+      time: reference
+      cost: Free
+      size: Growing
+      why: "A series on what tends to break when a young company grows. Investors look for the same things."
+    - title: "Guide to Raising Venture Capital"
+      url: https://www.holloway.com/g/venture-capital/preview
+      author: "Holloway"
+      year: 2019
+      time: reference
+      cost: Free preview, paid
+      size: Small
+      why: "Explains terms and process, so you can follow the conversation about the round."
+
+- id: books
+  name: "Books"
+  intro: "Seven books, some of them free."
+  links:
+    - title: "The Startup CTO's Handbook"
+      url: https://github.com/ZachGoldberg/Startup-CTO-Handbook
+      author: "Zach Goldberg"
+      time: book
+      cost: Free online
+      size: Small
+      start: true
+      why: "People, process and technology in one open book. Good for looking things up."
+    - title: "An Elegant Puzzle"
+      url: https://lethain.com/elegant-puzzle/
+      author: "Will Larson"
+      year: 2019
+      time: book
+      cost: Paid
+      size: Growing
+      why: "Team sizes, migrations and hiring in a department that grows fast."
+    - title: "Accelerate"
+      url: https://itrevolution.com/product/accelerate/
+      author: "Nicole Forsgren, Jez Humble and Gene Kim"
+      year: 2018
+      time: book
+      cost: Paid
+      size: Any
+      why: "The research behind the DORA metrics."
+    - title: "Team Topologies"
+      url: https://teamtopologies.com/book
+      author: "Matthew Skelton and Manuel Pais"
+      year: 2025
+      time: book
+      cost: Paid
+      size: Growing
+      why: "How to shape teams so they do not spend their days waiting for each other."
+    - title: "Staff Engineer"
+      url: https://staffeng.com/book/
+      author: "Will Larson"
+      year: 2021
+      time: book
+      cost: Paid
+      size: Growing
+      why: "How senior engineers lead without a team reporting to them."
+    - title: "Software Engineering at Google"
+      url: https://abseil.io/resources/swe-book
+      author: "Titus Winters, Tom Manshreck and Hyrum Wright"
+      year: 2020
+      time: book
+      cost: Free online
+      size: Large
+      why: "Looking after code for many years. Copy the thinking and leave the scale."
+    - title: "The Phoenix Project"
+      url: https://itrevolution.com/product/the-phoenix-project/
+      author: "Gene Kim, Kevin Behr and George Spafford"
+      year: 2013
+      time: book
+      cost: Paid
+      size: Any
+      why: "A novel about an IT manager in trouble. Lend it to a colleague outside technology."
+
+- id: communities
+  name: "Communities and newsletters"
+  intro: "People who have the same problems as you."
+  links:
+    - title: "LeadDev"
+      url: https://leaddev.com/
+      author: "LeadDev"
+      time: reference
+      cost: Free and paid
+      size: Any
+      start: true
+      why: "Articles, talks and events for people who lead engineers."
+    - title: "CTO Craft"
+      url: https://ctocraft.com/
+      author: "CTO Craft"
+      time: reference
+      cost: Free and paid
+      size: Any
+      why: "A community with coaching and events for CTOs."
+    - title: "The Pragmatic Engineer"
+      url: https://newsletter.pragmaticengineer.com/
+      author: "Gergely Orosz"
+      time: reference
+      cost: Free and paid
+      size: Any
+      why: "How tech companies work from the inside."
+    - title: "Refactoring"
+      url: https://refactoring.fm/
+      author: "Luca Rossi"
+      time: reference
+      cost: Free and paid
+      size: Any
+      why: "A weekly newsletter on engineering leadership and strategy."
+    - title: "Irrational Exuberance"
+      url: https://lethain.com/
+      author: "Will Larson"
+      time: reference
+      cost: Free
+      size: Growing
+      why: "The blog behind many links on this page."
+    - title: "engineering-management"
+      url: https://github.com/charlax/engineering-management
+      author: "Charles-Axel Dein"
+      time: reference
+      cost: Free
+      size: Any
+      why: "A much longer list, for when this one is not enough."
+
